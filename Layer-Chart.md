@@ -1,3 +1,4 @@
+```mermaid
 block-beta
     columns 16
     layer_1_16["Layer 1-16"]:16
@@ -95,3 +96,4 @@ block-beta
     label_master_14[" "]
     label_master_15[" "]
     label_master_16[" "]
+```
